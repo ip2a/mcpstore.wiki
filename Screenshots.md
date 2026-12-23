@@ -56,6 +56,14 @@ Renamed and saved.
 ![tool-edit-panel](img/tool-edit-panel.png)
 Edit panel.
 
+## Gateway calls
+
+Two simulated clients make real gateway calls. Follow the custom time tool description in the Claude scope and see how the gateway maps `find_library` to Context7’s `resolve-library-id` in the Codex scope.
+
+![Gateway calls from the Claude and Codex scopes](demo/gateway-calls-v1.gif)
+
+[HD video (MP4, 20 s)](https://github.com/ip2a/mcpstore/wiki/demo/gateway-calls-v1.mp4)
+
 ![gateway-name-mapping](img/gateway-name-mapping.png)
 The agent calls the new name. The gateway maps it back.
 
