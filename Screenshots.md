@@ -18,6 +18,12 @@ Sessions hosted by the daemon, not by agents.
 
 ## Configure once
 
+Codex and Development share Context7. Codex also has Cloudflare Docs, while Development has Git.
+
+![Switching between the Codex and Development scopes](demo/scope-sharing-v1.gif)
+
+[HD video (MP4, 11 s)](https://github.com/ip2a/mcpstore/wiki/demo/scope-sharing-v1.mp4)
+
 ![add-service](img/add-service.png)
 Add a service once.
 
