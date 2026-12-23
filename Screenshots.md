@@ -32,6 +32,12 @@ Agent project selection.
 
 ## Edit tool metadata
 
+Tell the agent to use `Europe/London` when no time zone is specified, without changing the server.
+
+![Editing the get_current_time tool description](demo/tool-edit-v1.gif)
+
+[HD video (MP4, 11.5 s)](https://github.com/ip2a/mcpstore/wiki/demo/tool-edit-v1.mp4)
+
 ![tool-edit-before](img/tool-edit-before.png)
 What the server ships.
 
