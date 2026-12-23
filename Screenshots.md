@@ -20,9 +20,9 @@ Sessions hosted by the daemon, not by agents.
 
 Codex and Development share Context7. Codex also has Cloudflare Docs, while Development has Git.
 
-![Switching between the Codex and Development scopes](demo/scope-sharing-v1.gif)
+![Switching between the Codex and Development scopes](demo/scope-sharing-v2.gif)
 
-[HD video (MP4, 11 s)](https://github.com/ip2a/mcpstore/wiki/demo/scope-sharing-v1.mp4)
+[HD video (MP4, 11 s)](https://github.com/ip2a/mcpstore/wiki/demo/scope-sharing-v2.mp4)
 
 ![add-service](img/add-service.png)
 Add a service once.
@@ -40,9 +40,9 @@ Agent project selection.
 
 Tell the agent to use `Europe/London` when no time zone is specified, without changing the server.
 
-![Editing the get_current_time tool description](demo/tool-edit-v1.gif)
+![Editing the get_current_time tool description](demo/tool-edit-v2.gif)
 
-[HD video (MP4, 11.5 s)](https://github.com/ip2a/mcpstore/wiki/demo/tool-edit-v1.mp4)
+[HD video (MP4, 11.5 s)](https://github.com/ip2a/mcpstore/wiki/demo/tool-edit-v2.mp4)
 
 ![tool-edit-before](img/tool-edit-before.png)
 What the server ships.
@@ -60,9 +60,9 @@ Edit panel.
 
 Two simulated clients make real gateway calls. Follow the custom time tool description in the Claude scope and see how the gateway maps `find_library` to Context7’s `resolve-library-id` in the Codex scope.
 
-![Gateway calls from the Claude and Codex scopes](demo/gateway-calls-v1.gif)
+![Gateway calls from the Claude and Codex scopes](demo/gateway-calls-v2.gif)
 
-[HD video (MP4, 20 s)](https://github.com/ip2a/mcpstore/wiki/demo/gateway-calls-v1.mp4)
+[HD video (MP4, 20 s)](https://github.com/ip2a/mcpstore/wiki/demo/gateway-calls-v2.mp4)
 
 ![gateway-name-mapping](img/gateway-name-mapping.png)
 The agent calls the new name. The gateway maps it back.
